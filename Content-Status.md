@@ -1,0 +1,35 @@
+# État du contenu
+
+> Statut : Implémenté  
+> Version d'introduction : 0.1.6-dev
+
+Cette page distingue les fonctionnalités déjà disponibles du contenu encore en préparation.
+
+## Implémenté ou testable
+
+| Élément | État | Version |
+|---|---|---|
+| Xenotype Jaffa | Prototype jouable | 0.1.1-dev |
+| Physiologie jaffa sans silhouette Hulk imposée | Implémenté | 0.1.2-dev |
+| Longévité jaffa à 150 % | Implémenté | 0.1.3-dev |
+| Traductions françaises du lot Jaffa | Implémenté | 0.1.4-dev |
+| Fondation du wiki joueur | Implémenté | 0.1.6-dev |
+| Xenotype `hôte Goa'uld` | Prototype à tester | 0.1.7-dev |
+| Naquadah dans le sang | Marqueur prototype | 0.1.7-dev |
+| Longévité de l'hôte Goa'uld à 500 % | Prototype à tester | 0.1.7-dev |
+
+## Prévu
+
+| Élément | État |
+|---|---|
+| Symbiotes Goa'uld libres | Prévu |
+| Implantation rituelle | Prévu |
+| Attaque sauvage d'un symbiote | Prévu |
+| Transfert entre hôtes | Prévu |
+| Extraction Tok'ra | Prévu |
+| Dépendance des Jaffa au symbiote ou à la trétonine | Prévu |
+| Faction des Grands Maîtres Goa'uld | Prévu |
+| Nation Jaffa libre | Prévu |
+| Résistance Tok'ra | Prévu |
+| Réplicateurs | Prévu |
+| Armes et armures Jaffa | Prévu |
