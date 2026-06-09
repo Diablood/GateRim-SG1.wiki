@@ -273,6 +273,23 @@ Tok'ra viendront ultérieurement.
 
 Pas encore.
 
-Depuis `0.1.41-dev`, les premières définitions techniques de groupes existent,
-mais elles ne sont pas encore reliées à la génération mondiale. Les visiteurs,
-marchands, colonies et événements Tok'ra seront activés progressivement.
+Depuis `0.1.41-dev`, les premiers profils internes `Combat` et `Peaceful`
+existent dans la faction Tok'ra masquée, mais la génération mondiale reste
+désactivée. Les visiteurs, marchands, colonies et événements Tok'ra seront
+activés progressivement.
+
+
+## Peut-on recevoir une visite Tok'ra ?
+
+Oui, à des fins de test depuis `0.1.42-dev`.
+
+Active le mode développeur puis lance :
+
+```text
+Do incident
+    ↓
+visiteurs Tok'ra pacifiques (test)
+```
+
+Une petite équipe non hostile apparaîtra puis repartira automatiquement. Les
+visites aléatoires du storyteller ne sont pas encore activées.
