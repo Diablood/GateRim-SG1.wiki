@@ -4,7 +4,7 @@ Bienvenue dans le wiki joueur français de **GateRim SG-1**, un mod inspiré de
 Stargate SG-1 pour RimWorld 1.6.
 
 > Statut du wiki : documentation française active
-> Version du mod documentée : `0.3.27-dev`
+> Version du mod documentée : `0.3.29-dev`
 
 ## Le mod en bref
 
@@ -46,13 +46,14 @@ des symbiotes, l'équipement, les événements et les opérations de terrain.
   livraisons clandestines.
 - [Opérations organiques récurrentes](Tokra-Organic-Operation-Opportunities) :
   observation discrète, analyse de renseignements, accueil médical prolongé
-  d'un agent blessé et remise de médicaments à un agent de liaison.
-  Les quatre opérations lisent désormais leurs données de mission depuis XML,
-  tandis que leurs interactions RimWorld spécialisées restent en C#. La difficulté
-  capturée lors de l'offre dimensionne la patrouille éventuelle de l'analyse
-  accélérée et la gravité médicale possible de l'agent accueilli.
-- Première mission sur carte temporaire : infiltration et sabotage d'un relais
-  Goa'uld, renforts différés, évacuation et débriefing Tok'ra.
+  d'un agent blessé, remise de médicaments à un agent de liaison et appel de
+  détresse vers un site mondial temporaire. Les cinq opérations lisent leurs
+  données de mission depuis XML, tandis que leurs interactions RimWorld
+  spécialisées restent en C#. La difficulté capturée lors de l'offre dimensionne
+  les patrouilles, les défenseurs du site et certains paramètres médicaux.
+- Missions sur cartes temporaires : appel de détresse à la situation incertaine,
+  ainsi qu'infiltration et sabotage d'un relais Goa'uld avec renforts différés,
+  évacuation et débriefing Tok'ra.
 
 ### Colonie et progression
 
@@ -72,6 +73,7 @@ grands chapitres de contenu suivants. Les directions durables sont notamment :
 
 - un framework réutilisable de missions et questlines, avec rejouabilité, variantes RP et difficulté adaptative ;
 - de nouveaux archétypes d'opérations Tok'ra réellement distincts ;
+- une progression d'introduction Tok'ra prévue à terme : première mission à enjeu, objet-clé, recherche dédiée puis construction du communicateur avant l'accès aux opérations récurrentes ;
 - une refonte visuelle globale, préparée par des concept arts, après la stabilisation des mécaniques et avant la Porte des étoiles ;
 - les futures cultures Asgard, Nox et Unas avec leurs noms et parcours propres ;
 - un storyteller GateRim SG-1 qui orchestre le mod sans rendre ses événements
@@ -80,9 +82,24 @@ grands chapitres de contenu suivants. Les directions durables sont notamment :
 - une phase ultérieure consacrée à la Porte des étoiles fonctionnelle et aux
   expéditions hors monde.
 
-Aucun ordre ni numéro de version intermédiaire n'est promis pour ces éléments.
-Leur planification dépend des tests, des dépendances techniques et de la
-stabilité des systèmes existants.
+L'audit de l'orchestration et l'appel à l'aide sur site mondial sont désormais
+intégrés. La prochaine étape est la livraison vers une base Tok'ra temporaire.
+Les autres éléments restent planifiés selon les tests, les dépendances
+techniques et la stabilité des systèmes existants.
+
+## Orchestration des opérations Tok'ra
+
+La version `0.3.29-dev` étend le planificateur partagé à cinq opérations tout
+en conservant une seule occurrence active, le filtrage avant tirage pondéré,
+les délais cachés après chaque résultat et la persistance après sauvegarde.
+
+L'appel de détresse crée un site mondial temporaire dont la situation réelle
+n'est révélée qu'à l'arrivée de la caravane. RimWorld gère l'entrée, la pause et
+l'enrôlement, tandis que le mod compose une scène cohérente et une extraction
+rapide après les soins. Le prochain ajout prévu est une livraison vers une base
+Tok'ra temporaire avec risques d'interception. Ces
+missions resteront rejouables et pourront être rééquilibrées après des tests
+prolongés.
 
 ## Liens utiles
 
@@ -92,3 +109,4 @@ stabilité des systèmes existants.
 - [Histoires culturelles](Cultural-Backstories)
 - [FAQ](FAQ)
 - [Dépôt GitHub principal](https://github.com/Diablood/GateRim-SG1)
+
